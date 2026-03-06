@@ -42,6 +42,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     TraeProjectTheme {
-        Greeting("Android")
+        Greeting("测试android")
     }
 }
